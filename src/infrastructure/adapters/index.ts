@@ -1,7 +1,2 @@
-/**
- * Infrastructure Adapters.
- *
- * Swappable implementations of core ports (InMemoryStorageAdapter, LibSqlStorageAdapter,
- * PathMatcher, TemplateEngine) will be exported from here in Tickets #3-#5.
- */
-export {};
+export * from "./path-matcher";
+export * from "./template-engine";
