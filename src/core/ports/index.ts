@@ -1,7 +1,4 @@
-/**
- * Core Ports (Plug-and-Play Interfaces).
- *
- * StoragePort, PathMatcherPort, TemplateEnginePort, ClockPort, and IdGeneratorPort
- * will be defined here in Ticket #2.
- */
-export {};
+export * from "./system.port";
+export * from "./path-matcher.port";
+export * from "./template-engine.port";
+export * from "./storage.port";
