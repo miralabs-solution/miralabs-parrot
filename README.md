@@ -28,13 +28,13 @@ tests/
 ## Development Commands
 
 ```bash
-npm run dev            # Start Next.js dev server
-npm run test           # Run Vitest test suite once
-npm run test:watch     # Run Vitest in watch mode (TDD loop)
-npm run test:coverage  # Run Vitest with v8 coverage report
-npm run typecheck      # TypeScript strict type-checking
-npm run lint           # ESLint
-npm run build          # Production Next.js build
+pnpm dev            # Start Next.js dev server
+pnpm test           # Run Vitest test suite once
+pnpm test:watch     # Run Vitest in watch mode (TDD loop)
+pnpm test:coverage  # Run Vitest with v8 coverage report
+pnpm typecheck      # TypeScript strict type-checking
+pnpm lint           # ESLint
+pnpm build          # Production Next.js build
 ```
 
 ## Roadmap (MVP v0.1)

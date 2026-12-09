@@ -2,6 +2,7 @@
   "name": "miralabs-parrot",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "pnpm@12.21.0",
   "description": "Mock API Studio built with Next.js, Clean Architecture, and TDD",
   "scripts": {
     "dev": "next dev",
