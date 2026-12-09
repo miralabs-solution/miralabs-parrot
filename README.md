@@ -46,3 +46,15 @@ pnpm build          # Production Next.js build
 5. **Ticket #5** — LibSQL/SQLite Storage Adapter (Drizzle) & DI Container + Contract Tests
 6. **Ticket #6** — Next.js Thin Layer Mock Runtime (`/m/:projectSlug/...`) & Admin API
 7. **Ticket #7** — Parrot Studio Dashboard UI (Endpoints, Scenarios, Live Inspector, Try It, cURL, Export/Import)
+
+## Deploy to Vercel + Turso
+
+1. Import `miralabs-solution/miralabs-parrot` on [vercel.com/new](https://vercel.com/new).
+2. Add the following Environment Variables in Vercel Project Settings (recommended for persistent storage across serverless invocations):
+   ```env
+   STORAGE_DRIVER=libsql
+   DATABASE_URL=libsql://<your-db-name>.turso.io
+   DATABASE_AUTH_TOKEN=<your-turso-auth-token>
+   ```
+3. Deploy — tables (`projects`, `endpoints`, `scenarios`, `request_logs`) are bootstrapped automatically on first request.
+
